@@ -3,86 +3,291 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – Aura (iOS)</title>
+  <title>Privacy Policy — Aura Car Media Player (iOS) | Kalton Studio</title>
+  <meta name="description" content="Privacy Policy for Aura Car Media Player for iOS by Kalton Studio LLC." />
   <style>
-    :root { color-scheme: dark; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0b0c10;
-      color: #e6e8ec;
-      line-height: 1.65;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 32px 20px 64px;
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --text: #111111;
+      --muted: #555555;
+      --border: #e5e7eb;
+      --accent: #d32f2f;
     }
-    h1, h2 { color: #ffffff; }
-    h1 { font-size: 1.9rem; margin-bottom: 4px; }
-    h2 { font-size: 1.2rem; margin-top: 28px; border-bottom: 1px solid #222630; padding-bottom: 6px; }
-    p, li { color: #c5cbd6; }
-    a { color: #ff6b4a; }
-    .meta { color: #8c95a6; font-size: 0.92rem; margin-bottom: 24px; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      margin-left: 20px;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    section {
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      color: var(--text);
+      font-size: 0.97rem;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      padding-left: 22px;
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .callout {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      margin-top: 48px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+      }
+      nav a {
+        margin-left: 0;
+        margin-right: 16px;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy — Aura for iOS</h1>
-  <p class="meta">Effective Date: December 13, 2026 &nbsp;•&nbsp; Developer: AuraLab</p>
+  <div class="container">
+    <header>
+      <a class="brand" href="/"><span>K</span>alton Studio</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/ios.html">iOS Privacy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="mailto:admin@kaltonstudio.com">Support</a>
+      </nav>
+    </header>
 
-  <p>
-    Aura ("the App") is an in-car media companion for iOS designed with privacy first:
-    <strong>zero ads, zero cross-app tracking, and no developer-hosted user accounts.</strong>
-    This policy explains what data the App accesses on your iPhone and how it is handled.
-  </p>
+    <main>
+      <h1>Privacy Policy — Aura Car Media Player (iOS)</h1>
+      <p class="meta">Effective Date: December 27, 2026 &middot; Kalton Studio LLC</p>
 
-  <h2>1. Google Sign-In &amp; YouTube API Services</h2>
-  <p>
-    If you choose to sign in with your Google account, Aura uses Google OAuth 2.0 and the
-    YouTube Data API v3 to display your playlists, subscriptions, and search results, and plays
-    videos using the official YouTube IFrame Player.
-  </p>
-  <ul>
-    <li><strong>Local Token Storage:</strong> Your OAuth tokens are stored exclusively on your device inside the encrypted iOS Keychain. AuraLab does not operate a backend server and never receives, stores, or sells your Google credentials or YouTube data.</li>
-    <li><strong>YouTube &amp; Google Policies:</strong> By using YouTube features in Aura, you are also bound by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-    <li><strong>Limited Use Compliance:</strong> Aura's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
-    <li><strong>Revoking Access:</strong> You can sign out inside Aura at any time or revoke Aura's access directly from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account Permissions</a> page.</li>
-  </ul>
+      <section>
+        <h2>1. Overview</h2>
+        <p>
+          Kalton Studio LLC ("we," "our," or "us") built <strong>Aura Car Media Player</strong> for iOS as a video queue organizer
+          that allows users to browse their own YouTube subscriptions and playlists and watch videos in the foreground via the
+          official embedded YouTube player. This Privacy Policy explains what data the app accesses, how it is used, how it is
+          protected, and your privacy controls.
+        </p>
+      </section>
 
-  <h2>2. Microphone &amp; Voice Search</h2>
-  <p>
-    Aura requests access to your iPhone's Microphone and Apple Speech Recognition solely when
-    you tap the Voice Search button to dictate a search query. Audio is processed through Apple's
-    native Speech framework and is never recorded, saved, or transmitted to AuraLab.
-  </p>
+      <section>
+        <h2>2. Google &amp; YouTube User Data We Access</h2>
+        <p>
+          If you choose to sign in with Google, Aura requests read-only access to your YouTube account using the
+          <code>https://www.googleapis.com/auth/youtube.readonly</code> scope. We access only the minimum data needed to provide
+          core app functionality:
+        </p>
+        <ul>
+          <li>Your YouTube channel subscriptions and playlists so you can browse and organize custom playback queues.</li>
+          <li>Video titles, thumbnails, channel names, and video identifiers associated with items in your subscriptions, playlists, or queues.</li>
+        </ul>
+        <p>
+          Aura does <strong>not</strong> modify, upload, comment on, or delete any YouTube content, and does not create a separate
+          Kalton Studio user account or backend profile.
+        </p>
+      </section>
 
-  <h2>3. Local App Data</h2>
-  <p>
-    Your saved queues, playback preferences, and cockpit themes are stored locally on your
-    iPhone. Deleting the App permanently removes all locally stored queues and settings.
-  </p>
+      <section>
+        <h2>3. How We Use Google User Data</h2>
+        <p>
+          Google and YouTube user data is used exclusively on your device to display your YouTube subscriptions and playlists,
+          organize your personal playback queues, and play selected videos inside the visible, unmodified official embedded YouTube
+          player in the foreground.
+        </p>
+        <div class="callout">
+          <strong>Google API Services User Data Policy (Limited Use):</strong> Aura Car Media Player's use and transfer of
+          information received from Google APIs adheres to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements. We never use Google user data for advertising, profiling, or training AI/ML models.
+        </div>
+      </section>
 
-  <h2>4. In-App Purchases &amp; Subscriptions</h2>
-  <p>
-    Aura Pro subscriptions (Monthly, Yearly) and Lifetime unlocks are processed exclusively by
-    Apple through the App Store and StoreKit. AuraLab does not collect, view, or store your
-    payment card or billing information. You can manage or cancel subscriptions anytime in your
-    iPhone's <strong>Settings &gt; Apple Account &gt; Subscriptions</strong>.
-  </p>
+      <section>
+        <h2>4. Data Sharing, Transfer, and Disclosure</h2>
+        <p>
+          <strong>Kalton Studio LLC does not sell, rent, share, transfer, or disclose your Google or YouTube user data to any third parties.</strong>
+        </p>
+        <ul>
+          <li><strong>No External App Servers:</strong> Aura operates strictly on-device. We do not operate backend servers that collect, store, or transmit your Google user data.</li>
+          <li><strong>Direct API Communication Only:</strong> Your device communicates directly with Google and YouTube APIs to authenticate your session and retrieve your requested library data.</li>
+          <li><strong>No Third-Party Advertising or Analytics SDKs:</strong> We do not share Google user data with advertisers, data brokers, analytics providers, or other third-party services.</li>
+          <li><strong>In-App Purchases:</strong> Optional Aura Pro upgrades are processed exclusively by Apple through StoreKit and the Apple App Store. Kalton Studio LLC does not receive or store your payment card details.</li>
+          <li><strong>Legal Compliance:</strong> Because Kalton Studio LLC does not collect or store Google user data on our servers, we hold no user data to disclose to external parties.</li>
+        </ul>
+      </section>
 
-  <h2>5. Analytics, Ads &amp; Third-Party Tracking</h2>
-  <p>
-    Aura contains no third-party advertising SDKs, no behavioral analytics trackers, and does
-    not track you across other apps or websites.
-  </p>
+      <section>
+        <h2>5. Data Protection and Security Mechanisms</h2>
+        <p>
+          We implement strict technical and architectural safeguards to protect all sensitive data and credentials accessed by Aura:
+        </p>
+        <ul>
+          <li><strong>Encryption in Transit:</strong> All network requests between the app and Google/YouTube APIs are encrypted in transit using industry-standard HTTPS/TLS.</li>
+          <li><strong>Secure Credential Storage (iOS Keychain):</strong> OAuth 2.0 access and refresh tokens are stored exclusively on your device inside the hardware-backed, encrypted <strong>iOS Keychain</strong>, protected by Apple's operating system security controls.</li>
+          <li><strong>Sandboxed Local Storage:</strong> Cached playlist metadata and custom queues are stored solely within the private, sandboxed iOS application container on your device and are never synced to Kalton Studio servers.</li>
+          <li><strong>Data Minimization &amp; Read-Only Scope:</strong> The app requests only the read-only <code>youtube.readonly</code> scope and never requests write or account-modification permissions.</li>
+          <li><strong>Immediate Sign-Out Cleanup:</strong> Tapping <strong>Sign Out</strong> inside Aura immediately stops playback, revokes/clears local OAuth tokens from the iOS Keychain, clears WebView session cookies, and deletes all locally cached queues and YouTube metadata.</li>
+        </ul>
+      </section>
 
-  <h2>6. Children's Privacy</h2>
-  <p>
-    Aura is not directed to children under 13, and we do not knowingly collect personal
-    information from children.
-  </p>
+      <section>
+        <h2>6. Data Retention, Deletion, and Revoking Access</h2>
+        <p>
+          You remain in full control of your data at all times:
+        </p>
+        <ul>
+          <li><strong>In-App Sign Out:</strong> Sign out from Settings inside Aura at any time to immediately erase all locally stored tokens, cookies, queues, and cached YouTube data.</li>
+          <li><strong>Uninstalling the App:</strong> Deleting Aura from your iPhone permanently removes all local app data.</li>
+          <li><strong>Revoking Google Access:</strong> In addition to signing out in Aura, you can revoke the app's access to your Google account at any time via the <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings page</a>.</li>
+        </ul>
+      </section>
 
-  <h2>7. Contact &amp; Support</h2>
-  <p>
-    If you have questions about this Privacy Policy or need support, contact us at:
-    <a href="mailto:hank.n.shad@gmail.com">hank.n.shad@gmail.com</a>.
-  </p>
+      <section>
+        <h2>7. YouTube API Services &amp; Third-Party Policies</h2>
+        <p>
+          Aura Car Media Player uses YouTube API Services. By using Aura, you are also subject to the
+          <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+          and the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+          Please also review our <a href="/terms.html">Terms of Service</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Children's Privacy</h2>
+        <p>
+          Aura Car Media Player is not directed to children under the age of 13, and we do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Changes to This Policy &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+          If you have questions about this Privacy Policy or our data practices, contact Kalton Studio LLC at
+          <a href="mailto:admin@kaltonstudio.com">admin@kaltonstudio.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div>&copy; 2026 Kalton Studio LLC. All rights reserved.</div>
+      <div>
+        <a href="/">Home</a> &middot;
+        <a href="/terms.html">Terms of Service</a> &middot;
+        <a href="mailto:admin@kaltonstudio.com">Support</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
