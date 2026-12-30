@@ -3,316 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kalton Studio — Aura Car Media Player</title>
-  <meta name="description" content="Kalton Studio LLC — Official website and support hub for Aura Car Media Player for iOS." />
+  <title>Kalton Studio LLC — Mobile &amp; CarPlay Software</title>
   <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #f8f9fa;
-      --text: #111111;
-      --muted: #555555;
-      --border: #e5e7eb;
-      --accent: #d32f2f;
-      --accent-dark: #b71c1c;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 48px 24px 64px;
-    }
-
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 24px;
-      margin-bottom: 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .brand {
-      font-size: 1.5rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .brand span {
-      color: var(--accent);
-    }
-
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.95rem;
-      margin-left: 20px;
-    }
-
-    nav a:hover {
-      color: var(--text);
-    }
-
-    .hero {
-      margin-bottom: 40px;
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-
-    h1 {
-      font-size: 2.1rem;
-      line-height: 1.2;
-      letter-spacing: -0.025em;
-      margin-bottom: 16px;
-    }
-
-    .lead {
-      font-size: 1.08rem;
-      color: var(--muted);
-      max-width: 680px;
-    }
-
-    section {
-      margin-bottom: 36px;
-    }
-
-    h2 {
-      font-size: 1.25rem;
-      margin-bottom: 14px;
-      letter-spacing: -0.01em;
-    }
-
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-top: 16px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 20px;
-    }
-
-    .card h3 {
-      font-size: 1rem;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      font-size: 0.93rem;
-      color: var(--muted);
-    }
-
-    .notice {
-      background: var(--surface);
-      border-left: 3px solid var(--accent);
-      border-radius: 0 8px 8px 0;
-      padding: 18px 20px;
-      font-size: 0.94rem;
-      color: var(--text);
-    }
-
-    .notice ul {
-      margin-top: 10px;
-      padding-left: 20px;
-      color: var(--muted);
-    }
-
-    .notice li {
-      margin-bottom: 6px;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 12px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 0.95rem;
-      font-weight: 500;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--bg);
-      transition: border-color 0.15s ease, background-color 0.15s ease;
-    }
-
-    .btn:hover {
-      border-color: var(--text);
-      background: var(--surface);
-    }
-
-    .btn-primary {
-      background: var(--text);
-      color: #ffffff;
-      border-color: var(--text);
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-dark);
-      border-color: var(--accent-dark);
-      color: #ffffff;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding-top: 24px;
-      margin-top: 48px;
-      font-size: 0.88rem;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    footer a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    footer a:hover {
-      color: var(--text);
-      text-decoration: underline;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-      }
-      nav a {
-        margin-left: 0;
-        margin-right: 16px;
-      }
-      h1 {
-        font-size: 1.75rem;
-      }
-    }
+    :root { --bg: #ffffff; --text: #111827; --muted: #4b5563; --border: #e5e7eb; --accent: #b91c1c; --card: #f9fafb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 36px; }
+    .brand { font-family: "Times New Roman", Times, serif; font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin: 0; }
+    .brand span { color: var(--accent); }
+    .tagline { color: var(--muted); margin: 8px 0 0; font-size: 1rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; margin-bottom: 28px; }
+    h2 { margin: 0 0 8px; font-size: 1.35rem; }
+    .badge { display: inline-block; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: #eff6ff; color: #1d4ed8; padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
+    .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
+    .links a { color: #1d4ed8; text-decoration: none; font-weight: 500; }
+    .links a:hover { text-decoration: underline; }
+    footer { border-top: 1px solid var(--border); padding-top: 24px; margin-top: 40px; font-size: 0.9rem; color: var(--muted); }
+    footer a { color: var(--text); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <div class="container">
+  <div class="wrap">
     <header>
-      <a class="brand" href="/"><span>K</span>alton Studio</a>
-      <nav>
-        <a href="#features">Features</a>
-        <a href="#compliance">YouTube Playback</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#support">Support</a>
-      </nav>
+      <h1 class="brand"><span>K</span>alton Studio</h1>
+      <p class="tagline">Independent mobile and automotive software crafted for focused, hands-free commuting.</p>
     </header>
 
     <main>
-      <section class="hero">
-        <div class="badge">iOS Application</div>
-        <h1>Aura Car Media Player</h1>
-        <p class="lead">
-          Aura Car Media Player is a streamlined iOS video queue organizer built by Kalton Studio LLC.
-          Sign in with your Google account to browse your YouTube subscriptions and playlists, organize custom playback queues,
-          and watch videos in the foreground through the official embedded YouTube player.
-        </p>
-      </section>
-
-      <section id="features">
-        <h2>Key Features</h2>
-        <div class="card-grid">
-          <div class="card">
-            <h3>Custom Queue Management</h3>
-            <p>
-              Combine videos from your YouTube subscriptions and playlists into organized, easy-to-manage queues inside a clean, high-contrast interface.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Official Embedded Playback</h3>
-            <p>
-              All YouTube videos play directly inside the visible, unmodified official YouTube embedded player in the foreground.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Private &amp; Read-Only</h3>
-            <p>
-              Aura uses read-only YouTube access solely to display your library on your device. Signing out clears all local queues, session tokens, and cookies.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="compliance">
-        <h2>YouTube API &amp; Playback Compliance</h2>
-        <div class="notice">
-          <strong>How Aura accesses and plays YouTube content:</strong>
-          <ul>
-            <li><strong>Foreground Video Only:</strong> YouTube videos play exclusively inside a visible, unmodified official embedded YouTube player while Aura is open in the foreground.</li>
-            <li><strong>No Background or Audio-Only Playback:</strong> Playback automatically pauses whenever the device is locked or the app moves to the background. Aura does not separate or isolate audio from YouTube videos and does not play YouTube content as audio-only or through Apple CarPlay.</li>
-            <li><strong>Read-Only Data Use:</strong> Aura requests the <code>youtube.readonly</code> scope strictly to list the signed-in user's own subscriptions and playlists for queue organization. Aura never modifies, uploads, or deletes YouTube content and does not store user data on external servers.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="privacy">
-        <h2>Privacy Policies</h2>
-        <p style="color: var(--muted); font-size: 0.95rem;">
-          Review how Kalton Studio LLC handles data for each platform:
-        </p>
+      <section class="card">
+        <span class="badge">iOS &amp; Apple CarPlay</span>
+        <h2>Aura Brief</h2>
+        <p>Turn email newsletters, web articles, and PDF documents into concise AI executive audio briefings designed for hands-free listening on iPhone and Apple CarPlay.</p>
         <div class="links">
-          <a class="btn btn-primary" href="/ios.html">iOS Privacy Policy</a>
-          <a class="btn" href="/android.html">Android Privacy Policy</a>
-          <a class="btn" href="/terms.html">Terms of Service</a>
-        </div>
-      </section>
-
-      <section id="support">
-        <h2>Support &amp; Contact</h2>
-        <p style="color: var(--muted); font-size: 0.95rem;">
-          Need help with Aura Car Media Player, account sign-out, or billing? Contact Kalton Studio LLC directly:
-        </p>
-        <div class="links">
-          <a class="btn" href="mailto:admin@kaltonstudio.com">admin@kaltonstudio.com</a>
+          <a href="/aurabrief-support.html">Support &amp; FAQ</a>
+          <a href="/aurabrief-privacy.html">Privacy Policy</a>
         </div>
       </section>
     </main>
 
     <footer>
-      <div>&copy; 2026 Kalton Studio LLC. All rights reserved.</div>
-      <div>
-        <a href="/ios.html">iOS Privacy</a> &middot;
-        <a href="/android.html">Android Privacy</a> &middot;
-        <a href="/terms.html">Terms of Service</a> &middot;
-        <a href="mailto:admin@kaltonstudio.com">Support</a>
-      </div>
+      <p>&copy; 2026 Kalton Studio LLC. All rights reserved.</p>
+      <p>Contact: <a href="mailto:admin@kaltonstudio.com">admin@kaltonstudio.com</a></p>
     </footer>
   </div>
 </body>
