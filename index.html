@@ -3,49 +3,215 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kalton Studio LLC — Mobile &amp; CarPlay Software</title>
+  <title>Kalton Studio LLC — Mobile, CarPlay &amp; Android Auto Software</title>
   <style>
-    :root { --bg: #ffffff; --text: #111827; --muted: #4b5563; --border: #e5e7eb; --accent: #b91c1c; --card: #f9fafb; }
+    :root {
+      --bg: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #b91c1c;
+      --accent-soft: #fef2f2;
+      --link: #1d4ed8;
+      --card: #f9fafb;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
-    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 36px; }
-    .brand { font-family: "Times New Roman", Times, serif; font-size: 2rem; font-weight: 700; letter-spacing: 0.02em; margin: 0; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 36px 24px 64px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 40px;
+    }
+    .brand {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin: 0;
+      color: var(--text);
+      text-decoration: none;
+    }
     .brand span { color: var(--accent); }
-    .tagline { color: var(--muted); margin: 8px 0 0; font-size: 1rem; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; margin-bottom: 28px; }
-    h2 { margin: 0 0 8px; font-size: 1.35rem; }
-    .badge { display: inline-block; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: #eff6ff; color: #1d4ed8; padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
-    .links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
-    .links a { color: #1d4ed8; text-decoration: none; font-weight: 500; }
+    nav { display: flex; gap: 20px; font-size: 0.95rem; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    nav a:hover { color: var(--text); }
+
+    .hero { margin-bottom: 44px; }
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      line-height: 1.25;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+      margin: 0;
+    }
+
+    .section-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+    .badge.android { background: #ecfdf5; color: #047857; }
+    .badge.soon { background: var(--accent-soft); color: var(--accent); }
+
+    .card h2 { margin: 0 0 8px; font-size: 1.35rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 18px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    .links a { color: var(--link); text-decoration: none; font-weight: 500; }
     .links a:hover { text-decoration: underline; }
-    footer { border-top: 1px solid var(--border); padding-top: 24px; margin-top: 40px; font-size: 0.9rem; color: var(--muted); }
-    footer a { color: var(--text); text-decoration: none; }
+    .links span.muted { color: var(--muted); font-size: 0.9rem; }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 24px 0;
+      border-top: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .pillar h3 { margin: 0 0 6px; font-size: 1rem; }
+    .pillar p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--text); text-decoration: none; font-weight: 500; }
     footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <h1 class="brand"><span>K</span>alton Studio</h1>
-      <p class="tagline">Independent mobile and automotive software crafted for focused, hands-free commuting.</p>
+      <a class="brand" href="/"><span>K</span>alton Studio</a>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#principles">About</a>
+        <a href="mailto:support@kaltonstudio.com">Contact</a>
+      </nav>
     </header>
 
-    <main>
-      <section class="card">
-        <span class="badge">iOS &amp; Apple CarPlay</span>
-        <h2>Aura Brief</h2>
-        <p>Turn email newsletters, web articles, and PDF documents into concise AI executive audio briefings designed for hands-free listening on iPhone and Apple CarPlay.</p>
-        <div class="links">
-          <a href="/aurabrief-support.html">Support &amp; FAQ</a>
-          <a href="/aurabrief-privacy.html">Privacy Policy</a>
+    <section class="hero">
+      <h1>Focused software for hands-free commuting.</h1>
+      <p>Kalton Studio LLC designs independent mobile and automotive applications for iPhone, Android, Apple CarPlay, and Android Auto.</p>
+    </section>
+
+    <main id="products">
+      <p class="section-title">Products</p>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <div class="badges">
+              <span class="badge">iOS &amp; CarPlay</span>
+              <span class="badge android">Android &amp; Android Auto</span>
+            </div>
+            <h2>Aura Brief</h2>
+            <p>Turn email newsletters, web articles, pasted text, and PDF documents into natural AI audio briefings—built for safe, hands-free listening on your phone and in your car.</p>
+          </div>
+          <div class="links">
+            <a href="/aurabrief-support.html">Support &amp; FAQ</a>
+            <a href="/aurabrief-privacy.html">iOS Privacy</a>
+            <a href="/android.html">Android Privacy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="badges">
+              <span class="badge soon">In Development</span>
+              <span class="badge">CarPlay</span>
+              <span class="badge android">Android Auto</span>
+            </div>
+            <h2>Aura Drive</h2>
+            <p>A driver-first commute audio hub uniting podcasts, radio, and personal audio libraries with Highway Voice Boost and instant audio bookmarks.</p>
+          </div>
+          <div class="links">
+            <span class="muted">Coming soon from Kalton Studio LLC</span>
+          </div>
+        </article>
+      </div>
+
+      <section id="principles" class="pillars">
+        <div class="pillar">
+          <h3>Driver-Safe by Design</h3>
+          <p>Native Apple CarPlay and Android Auto templates engineered for minimal glance time and steering-wheel controls.</p>
+        </div>
+        <div class="pillar">
+          <h3>Privacy-First</h3>
+          <p>No ad networks, no data brokers, and no selling personal data. Subscriptions are handled directly by Apple and Google Play.</p>
+        </div>
+        <div class="pillar">
+          <h3>Built to Scale</h3>
+          <p>Independent apps crafted under Kalton Studio LLC with offline resilience and cross-platform parity.</p>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>&copy; 2026 Kalton Studio LLC. All rights reserved.</p>
-      <p>Contact: <a href="mailto:support@kaltonstudio.com">support@kaltonstudio.com</a></p>
+      <div>&copy; 2026 Kalton Studio LLC. All rights reserved.</div>
+      <div>Contact: <a href="mailto:support@kaltonstudio.com">support@kaltonstudio.com</a></div>
     </footer>
   </div>
 </body>
